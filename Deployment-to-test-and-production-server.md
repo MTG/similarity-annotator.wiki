@@ -6,4 +6,4 @@ fab -R test deploy:name_of_the_branch
 
 For deploying to production execute:
 ```
-fab -R production deploy
+fab -R production deploy:master
