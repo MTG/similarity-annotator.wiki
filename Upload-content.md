@@ -10,7 +10,7 @@ The data set description file must be a .json file and has to be placed in the r
  
 ```
 {
-  "exercise identifier 1": {
+  "exercise 1": {
                               "name": "exercise name to be shown in the website",
 
                               "recs": [ {
