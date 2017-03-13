@@ -11,30 +11,30 @@ The data set description file must be a .json file and has to be placed in the r
 ```
 {
   "exercise 1": {
-                              "name": "exercise name to be shown in the website",
+                  "name": "exercise name to be shown in the website",
 
-                              "recs": [ {
-                                          "_id": "sound 1 identifier",
-                                          "path": "sound file path 1"
-                                        },
-                                        {
-                                          "_id": "sound 2 identifier",
-                                          "path": "sound file path 2"
-                                        }
-                                       ...
-                                      ],
+                  "recs": [ {
+                              "_id": "sound 1 identifier",
+                              "path": "sound file path 1"
+                            },
+                            {
+                              "_id": "sound 2 identifier",
+                              "path": "sound file path 2"
+                            }
+                           ...
+                          ],
 
-                              "ref_media": "path to the reference sound of the exercise",
+                  "ref_media": "path to the reference sound of the exercise",
 
-                              "tiers": {
-                                        "tier name": {
-                                                        "point_annotations": "any string or number",
-                                                        "special_parent_tier": "special_tier_name",
-                                                        "parent_tier": "parent_tier_name"
-                                                        }
-                                         ...
-                                        }
-                              }
+                  "tiers": {
+                            "tier name": {
+                                            "point_annotations": "any string or number",
+                                            "special_parent_tier": "special_tier_name",
+                                            "parent_tier": "parent_tier_name"
+                                            }
+                             ...
+                            }
+                  }
     ...
 }
 ```
