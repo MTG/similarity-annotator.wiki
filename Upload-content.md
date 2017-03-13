@@ -9,23 +9,32 @@ Optionally you can specify which tiers have to be created for each exercise.
 The data set description file must be a .json file and has to be placed in the root directory of the data set.
  
 ```
-{'_exercise identifier 1_':
-    
-   {'name': '_exercise name to be shown in the website_'
+{
+  "exercise identifier 1": {
+                              "name": "exercise name to be shown in the website",
 
-    'recs': [  {'_id': '_sound 1 identifier_',
-                'path': '_sound file path 1_'
-                },
+                              "recs": [ {
+                                          "_id": "sound 1 identifier",
+                                          "path": "sound file path 1"
+                                        },
+                                        {
+                                          "_id": "sound 2 identifier",
+                                          "path": "sound file path 2"
+                                        }
+                                       ...
+                                      ],
 
-               {'_id': '_sound 2 identifier_',
-                'path': '_sound file path 2_'
-                }
-              ...
-             ],
+                              "ref_media": "path to the reference sound of the exercise",
 
-    'ref_media': '_path to the reference sound of the exercise_'
-    } ,
-  ...
-
+                              "tiers": {
+                                        "tier name": {
+                                                        "point_annotations": "any string or number",
+                                                        "special_parent_tier": "special_tier_name",
+                                                        "parent_tier": "parent_tier_name"
+                                                        }
+                                         ...
+                                        }
+                              }
+    ...
 }
 ```
