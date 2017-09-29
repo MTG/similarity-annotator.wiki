@@ -32,6 +32,44 @@ The data set description file must be a .json file and has to be placed in the r
 }
 ```
 
+# Rubric description file format
+```
+{
+    "tier name 1": {
+        "rubric": {
+            "ratings": [
+                0, 
+                1
+            ]
+        }
+    }, 
+    "tier name 2": {
+        "parent_tier": "parent tier name" (optional), e.g. "tier name 1", 
+        "rubric": {
+            "ratings": [
+                1, 
+                2, 
+                3
+            ]
+        }
+    }, 
+    "tier name 3": {
+        "rubric": {
+            "ratings": [
+                1, 
+                2, 
+                3, 
+                4, 
+                5,
+                ...
+            ]
+        }
+    ...
+    }
+}
+
+```
+
 # Run the script
 The script has to run on the server.
 ```
