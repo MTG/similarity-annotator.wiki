@@ -25,15 +25,8 @@ The data set description file must be a .json file and has to be placed in the r
                           ],
 
                   "ref_media": "path to the reference sound of the exercise",
+                  "tanpura": "path to the pitch reference sound file (optional)"
 
-                  "tiers": {
-                            "tier name": {
-                                            "point_annotations": "any string or number",
-                                            "special_parent_tier": "special_tier_name",
-                                            "parent_tier": "parent_tier_name"
-                                            }
-                             ...
-                            }
                   }
     ...
 }
