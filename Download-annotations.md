@@ -11,7 +11,7 @@ And finally run the command:
 ```
 docker-compose run --rm web python manage.py download_annotations _data_set_name_
 ```
-This will create the same directoreis structure of the uploaded data set and will create a .json file per each sound in the following format:
+This will create the same directories structure of the uploaded data set and will create a .json file per each sound in the following format:
 ```
 {
   "dimension 1":[
