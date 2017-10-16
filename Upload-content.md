@@ -1,8 +1,6 @@
-# Create Data set
-To upload content to the similarity-annotator running on UPF servers first ask @oriolromani or @andrebola to create a DataSet object for you data in the DB.
-
 # Create .json files with the Data Set description
-In order to upload your sounds to the web you have to create a .json file to describe where the sounds are stored in /mtg-shared, which exercises have to be created and which is the reference sound of the exercise. 
+The data set has to be copied to /mnt/asplab-web/asplab-shared/similarity-annotator/import
+In order to upload your sounds to the web you have to create a .json file to describe where the sounds are stored, which exercises have to be created and which is the reference sound of the exercise. 
 Optionally you can specify which tiers have to be created for each exercise.
 If there is segmentation data for some sounds, it can be uploaded as well to the website using another .json file placed in the same directory of the corresponding sound file. This file has to have the same file name than the sound file but wiht the .trans_json extension.
 
