@@ -42,4 +42,9 @@ This will create the same directoreis structure of the uploaded data set and wil
   "dimension 2":[]
 }
 ```
-
+## Copy annotation files into your local machine
+Finally, if you wan to cpy the annotation files into your local machine we recommend you use rsync.
+As the directories strcuture is maintained you can move to the directory in your local machine in which you have the data set and run:
+```
+rsync -r asplab@asplab-web1.s.upf.edu:/mnt/asplab-web/asplab-shared/similarity-annotator/export/__data_set_directory_name__ .
+```
