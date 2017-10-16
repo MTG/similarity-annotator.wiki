@@ -1,4 +1,4 @@
-# Create .json files with the Data Set description
+### Create .json files with the Data Set description
 The data set has to be copied to /mnt/asplab-web/asplab-shared/similarity-annotator/import
 In order to upload your sounds to the web you have to create a .json file to describe where the sounds are stored, which exercises have to be created and which is the reference sound of the exercise. 
 Optionally you can specify which tiers have to be created for each exercise.
