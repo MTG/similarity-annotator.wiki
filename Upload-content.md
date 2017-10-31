@@ -99,6 +99,6 @@ ssh to asplab-web1.s.upf.edu
 
 cd /asplab-configuration/similarity-annotator
 
-docker-compose run --rm web python manage.py upload_sounds_from_camut data_set_name path_to_data_set description_file username 
+docker-compose run --rm web python manage.py upload_data_set data_set_name path_to_data_set description_file username 
 ```
 
