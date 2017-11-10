@@ -3,9 +3,9 @@ To dump the annotations in the DB into files we use a Django management command.
 ```
 ssh asplab@asplab-web1.s.upf.edu
 ```
-Then move to the similarity-annotator directory like:
+Then move to the similarity-annotator directory:
 ```
-cd /asplab-configuration/similarity-annotator
+cd asplab-configuration/similarity-annotator
 ```
 And finally run the command:
 ```
